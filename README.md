@@ -10,6 +10,10 @@ I designed a single-cycle processor with a custom 9-bit instruction set. I wrote
 
 I took a SystemVerilog Viterbi design through synthesis. The design computes branch metrics, runs add–compare–select, stores survivor paths, and traces back to recover the decoded bits. In one test, it recovered all 256 data bits with a single corrupted input bit. The source folder contains the encoder, decoder, and supporting RTL.
 
+## [Synchronous FIFO verification](https://github.com/nafimahbubucsd/rtl-verification-portfolio/tree/main/fifo)
+
+I paired the FIFO RTL with a layered SystemVerilog testbench. The driver and monitor exercise the interface, the scoreboard checks output order, and a covergroup tracks stimulus. The source includes the hex input fixture used by the testbench.
+
 ## SystemVerilog verification labs
 
 I exercised APB setup and access sequencing, wrote assertion and counter coverage tests, and practiced calling a C function from a SystemVerilog testbench through DPI-C. The lab code is not included here.
